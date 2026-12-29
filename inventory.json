@@ -1,0 +1,10 @@
+[
+  {"id":"E01","title":"Solstice Hoops","piece":"earrings","metal":"gold","style":"minimal","price":68,"tone":"#bc9050","accent":"","pairs":["black","navy","green","brown","cream"],"detail":"Slim oval hoops add warmth and leave the neckline free."},
+  {"id":"N01","title":"Lune Pearl Pendant","piece":"necklace","metal":"gold","style":"classic","price":88,"tone":"#bc9050","accent":"#f3e5ca","pairs":["navy","blue","black","green","cream"],"detail":"A single pearl adds a small highlight at the collarbone."},
+  {"id":"R01","title":"Dove Signet","piece":"ring","metal":"silver","style":"minimal","price":72,"tone":"#8994a4","accent":"#dae2e8","pairs":["gray","grey","white","blue","purple","pink"],"detail":"The cool silver and rounded face give the look a clean finish."},
+  {"id":"E02","title":"Noir Drops","piece":"earrings","metal":"silver","style":"statement","price":104,"tone":"#8994a4","accent":"#32343b","pairs":["white","gray","grey","pink","red","black"],"detail":"Polished onyx offers a defined silhouette and a deep neutral accent."},
+  {"id":"B01","title":"Contour Cuff","piece":"bracelet","metal":"rose gold","style":"minimal","price":82,"tone":"#bc8071","accent":"","pairs":["pink","white","beige","cream","brown","orange"],"detail":"A gently curved cuff picks up warm tones at the wrist."},
+  {"id":"N02","title":"Verdant Pendant","piece":"necklace","metal":"silver","style":"statement","price":126,"tone":"#8994a4","accent":"#52796b","pairs":["black","white","cream","purple","navy","yellow"],"detail":"A deep green stone brings a single point of color to a simple neckline."},
+  {"id":"E03","title":"Opaline Studs","piece":"earrings","metal":"rose gold","style":"classic","price":62,"tone":"#bc8071","accent":"#f3e5ca","pairs":["pink","red","beige","cream","white"],"detail":"Small pearl studs soften a print or a high neckline."},
+  {"id":"B02","title":"Meridian Bangle","piece":"bracelet","metal":"gold","style":"classic","price":95,"tone":"#bc9050","accent":"#eee2c5","pairs":["navy","green","brown","orange","black"],"detail":"A fine bangle catches the light beside a clean sleeve."}
+]
