@@ -2,6 +2,8 @@
 
 Atelier is a macOS desktop prototype for designing jewellery in English and styling outfits with pieces from an eight-item sample inventory. It starts its Python backend automatically on a private localhost port.
 
+![Atelier’s macOS inventory screen showing eight sample jewellery designs](docs/atelier-inventory.jpg)
+
 ## Run the prototype
 
 Build Atelier using the instructions below, then open **Atelier.app** on macOS 15 or newer. Python 3.9 or newer must be available as `python3`. The fallback features work immediately with Python alone.
